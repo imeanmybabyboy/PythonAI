@@ -1,0 +1,9 @@
+Встановлення оточення.
+1. Python - 3.13.13
+2. Створюємо локальне оточення Python:
+    > C:\Users\pushe\AppData\Local\Programs\Python\Python313
+3. Активуємо оточення
+4. Встановлюємо пакети  (при включеному оточенні)
+    > pip install jupyter
+5. Запускаємо робочий сервер
+    > jupyter notebook
